@@ -53,7 +53,9 @@ export default function Home() {
         return;
       }
 
-      setPasteUrl(data.url);
+      // Construct full URL with base URL
+      const fullUrl = `${window.location.origin}${data.url}`;
+      setPasteUrl(fullUrl);
       setContent('');
       setTtlSeconds('');
       setMaxViews('');
